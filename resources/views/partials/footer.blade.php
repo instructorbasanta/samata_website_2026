@@ -26,7 +26,7 @@
         <h4>Useful Links</h4>
         <ul>
           <li><a href="{{ route('contact') }}">Admission</a></li>
-          <li><a href="{{ route('events.index') }}">Academic Calendar</a></li>
+          <li><a href="/academic-calendar">Academic Calendar</a></li>
           <li><a href="{{ route('events.index') }}">Events &amp; Notices</a></li>
           <li><a href="{{ route('contact') }}">Enquiries</a></li>
         </ul>

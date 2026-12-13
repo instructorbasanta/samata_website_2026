@@ -97,7 +97,7 @@
     <div class="form-group">
         <label for="short_description">Short Description</label>
         <textarea id="short_description" name="short_description" rows="3" maxlength="500"
-                  class="form-control @error('short_description') is-invalid @enderror"
+                  class="form-control no-editor @error('short_description') is-invalid @enderror"
                   placeholder="One or two sentences (max 500 characters)">{{ old('short_description', $course->short_description) }}</textarea>
         @error('short_description')
         <span class="invalid-feedback">{{ $message }}</span>

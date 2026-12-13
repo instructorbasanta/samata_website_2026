@@ -522,6 +522,21 @@ return [
                 ],
             ],
         ],
+        'Ckeditor' => [
+            'active' => true,   // loads on every admin page
+            'files' => [
+                [
+                    'type'     => 'js',
+                    'asset'    => false,
+                    'location' => 'https://cdn.ckeditor.com/ckeditor5/41.4.2/classic/ckeditor.js',
+                ],
+                [
+                    'type'     => 'js',
+                    'asset'    => true,
+                    'location' => 'assets/admin/js/ckeditor-init.js',
+                ],
+            ],
+        ],
     ],
 
     /*

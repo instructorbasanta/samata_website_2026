@@ -34,7 +34,7 @@
     <div class="form-group">
         <label for="value">Value</label>
         <textarea id="value" name="value" rows="4"
-                  class="form-control @error('value') is-invalid @enderror"
+                  class="form-control  @error('value') is-invalid @enderror"
                   placeholder="Setting value">{{ old('value', $setting->value) }}</textarea>
         @error('value')
         <span class="invalid-feedback">{{ $message }}</span>
